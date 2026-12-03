@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-01 10:26:45",
+  "timestamp": "2026-12-03 14:38:59",
   "source": "https://www.ziyuanzu.com",
   "resources": [
     {
@@ -12,7 +12,7 @@
       "health": {
         "url": "https://www.ziyuanzu.com/about",
         "status_code": 200,
-        "response_time_ms": 179.0,
+        "response_time_ms": 252.3,
         "is_alive": true,
         "error": null
       }
